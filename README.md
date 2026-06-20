@@ -5,13 +5,11 @@
 
 # Streamlit link - https://ai-branding-assistant-capstone-project-group-1-62wimproqspsfyw.streamlit.app/
 
-### Capstone Project – Data Preprocessing & Understanding
+### Data Preprocessing & Understanding
 
-## 👥 Team Members
+## 👥 Created By
 
-* Yash (WACP ID - 1000199)
-* Akshith Reddy (WACP ID - 1000194)
-* Anish Bammidi (WACP ID - 1000198)
+* Anish Bammidi 
 
 ---
 
